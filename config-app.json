@@ -3,5 +3,6 @@
   "sheetUrl": "",
   "renderUrl": "https://transcripcion-render.onrender.com",
   "asyncQueue": true,
-  "queueOnly": true
+  "queueOnly": true,
+  "directUploadUrl": "https://reescritor-thinkpad.tailae3b4b.ts.net"
 }
